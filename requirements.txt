@@ -1,0 +1,20 @@
+# Python >=3.10 recomendado (funciona en 3.13)
+customtkinter==5.2.2
+faster-whisper==1.2.1
+imageio-ffmpeg==0.6.0
+ctranslate2==4.7.1
+onnxruntime==1.24.3
+huggingface_hub==1.5.0
+numpy==2.4.2
+av==16.1.0
+# Dependencias de faster-whisper
+pyyaml>=5.3,<7
+packaging>=24.2
+# Dependencias de la GUI
+rich>=12.3.0
+# Dependencias de CustomTkinter
+colorama>=0.4.6
+darkdetect>=0.8.0
+# Utilidades
+filelock>=3.10.0
+tqdm>=4.67.3
